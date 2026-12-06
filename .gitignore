@@ -1,0 +1,18 @@
+# Ключи доступа
+.env
+secretkeys.py
+
+# Обученные модели и данные
+models/
+*.pkl
+*.csv
+
+# Кэш Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
