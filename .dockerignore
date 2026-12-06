@@ -1,0 +1,6 @@
+.env
+secretkeys.py
+__pycache__
+*.ipynb
+.git
+models/
