@@ -20,3 +20,6 @@ env/
 # Логи и артефакты MLflow
 mlruns/
 mlflow.db
+
+# Кэш тестов
+.pytest_cache/
